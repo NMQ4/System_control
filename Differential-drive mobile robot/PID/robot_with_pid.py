@@ -465,7 +465,7 @@ def draw_panel(
 def main():
     pygame.init()
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
-    pygame.display.set_caption("Differential Drive Robot - PID Tracking - State Noise V3 - Aligned UI")
+    pygame.display.set_caption("Differential Drive Robot - PID Tracking - State Noise - Aligned UI")
     clock = pygame.time.Clock()
 
     font = pygame.font.SysFont("Arial", 22, bold=True)
